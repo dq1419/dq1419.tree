@@ -124,10 +124,8 @@ assets/og-image.png     社交分享预览图
 
 ## 📄 License
 
-基于原项目改造，遵循原项目 MIT 协议。
-
-【待确认】原项目 `LICENSE` 文件尚未一并放入本仓库，正式开源前建议补上原作者版权声明文件。
+本项目基于 Timo8848/gesture-Christmas_tree-3d_with_photo（原作者 Pan Wang，Copyright (c) 2025）改造。原项目 MIT 许可证原文与版权声明已完整保留在 LICENSE 文件中，并附本仓库改造说明。
 
 ---
 
-**Merry Christmas & Happy Everything!**
+**Merry Christmas & Happy Everything!**        阿杜
