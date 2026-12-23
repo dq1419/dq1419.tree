@@ -1,0 +1,17 @@
+# Python venv
+venv/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Personal photos
+images/*
+!images/.gitkeep
+!images/manifest.example.json
